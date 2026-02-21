@@ -1,0 +1,316 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    overflow-x: hidden;
+}
+/* announcement bar */
+.announcement-bar {
+  background-color: rgb(38, 0, 255);
+  font-size: 14px;
+  border-bottom: 1px solid #ddd;
+  color: #ffffff;
+}
+
+.announcement-bar a {
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.announcement-bar a:hover {
+  color: #09ff00;
+}
+
+@media (max-width: 576px) {
+  .announcement-bar .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .right-icons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* navbar button */
+/* From Uiverse.io by mrhyddenn */ 
+button {
+  background: transparent;
+  color: #fff;
+  font-size: 17px;
+  text-transform: uppercase;
+  font-weight: 600;
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+  perspective: 30rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.308);
+}
+
+button::before {
+  content: "";
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  border-radius: 10px;
+  background: linear-gradient(
+    320deg,
+    rgba(255, 255, 255, 0.678),
+    rgb(170, 166, 166)
+  );
+  z-index: 1;
+  transition: background 3s;
+}
+
+button:hover::before {
+  animation: rotate 1s;
+  transition: all 0.5s;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotateY(180deg);
+  }
+
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+
+/* hero section */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    .hero-slider {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-slider img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+
+    .hero-slider img.active {
+      opacity: 1;
+      z-index: 1;
+    }
+
+    @media (max-width: 768px) {
+      .hero-slider {
+        height: 50vh;
+      }
+    }
+
+/* course section */
+.course-card {
+  transition: transform 0.3s ease;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+  .course-card:hover {
+    border-color: #33ff00;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+  }
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.course-image {
+  position: relative;
+  overflow: hidden;
+  height: 220px;
+}
+
+.course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgb(17, 0, 255);
+  color: white;
+  padding: 5px 12px;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .course-image {
+    height: 180px;
+  }
+}
+
+/* section 3 */
+ @media (max-width: 768px) {
+    .laptop-course-enquiry-section .row {
+      flex-direction: column;
+    }
+  }
+  .form-container .form-control,
+  .form-container .form-select {
+    border-radius: 8px;
+    padding: 12px 15px 12px 40px;
+    font-size: 15px;
+    border: 1px inset #ddd;
+    transition: all 0.3s ease-in-out;
+    box-shadow: inset 1px 1px 4px rgba(0,0,0,0.9);
+    overflow-x: hidden;
+  }
+  .form-container{
+    box-shadow: inset 1px 10px 15px rgba(0,0,0,0.9) !important;
+    overflow-x: hidden;
+  }
+  .form-container .form-control:focus,
+  .form-container .form-select:focus {
+    border: 1px inset #000000;
+    box-shadow: inset 0 0 8px rgba(255, 165, 0, 0.3);
+    outline: none;
+    overflow-x: hidden;
+  }
+  .input-icon {
+    position: relative;
+  }
+  .input-icon i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: #ff0000;
+    font-size: 16px;
+  }
+  .formbutton{
+    background-color: red;
+    color: white;
+    overflow-x: hidden;
+  }
+  .formbutton:hover{
+    background-color: rgb(17, 0, 255);
+    color: white;
+  }
+  .form-container:hover {
+    box-shadow: inset 0 10px 20px rgba(0, 0, 0, 0.9);
+    /* border: 1px solid #ff0000; */
+    box-sizing: border-box;
+  }
+
+/* section 4 */
+  .awards-achievement-section .video-box {
+    border: 4px solid white;
+    transition: transform 0.3s ease-in-out;
+  }
+
+  .awards-achievement-section .video-box:hover {
+    transform: scale(1.03);
+  }
+
+  .awards-achievement-section .fa-2x {
+    color: #ffd700;
+  }
+
+  @media (max-width: 768px) {
+    .awards-achievement-section .text-center h3 {
+      font-size: 1.5rem;
+    }
+  }
+
+/* section 5 */
+  .testimonial-section{
+    overflow: hidden;
+  }
+  .testimonial-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+  }
+  .testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.6);
+  }
+
+
+  /* aboutus section 1 */
+  .aboutus-hero-section {
+  background: linear-gradient(90deg, rgba(123, 31, 162, 0.9), rgba(30, 136, 229, 0.9)),
+              url('your-background-image.jpg') center/cover no-repeat;
+  height: 200px;
+  padding-top: 40px;
+}
+
+.aboutus-hero-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.aboutus-hero-section .breadcrumb {
+  background: transparent;
+  padding: 0;
+  margin: 0;
+}
+.aboutus-hero-section .breadcrumb-item + .breadcrumb-item::before {
+  color: white;
+}
+
+/* aboutus section 2 */
+.aboutus-info-section {
+  background: linear-gradient(to right, #ffffff, #f8f9fc);
+}
+
+.aboutus-info-section h2 {
+  color: #111;
+}
+
+.aboutus-info-section p {
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .aboutus-info-section {
+    text-align: center;
+  }
+  .aboutus-info-section img {
+    max-width: 80%;
+    margin-top: 20px;
+  }
+}
+
+/* aboutus section 3 */
+    .feature-box{
+        overflow: hidden;
+    }
+  .feature-box:hover {
+    border: 1px solid #007bff;
+    box-shadow: 0 0 20px rgba(0,123,255,0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+  }
